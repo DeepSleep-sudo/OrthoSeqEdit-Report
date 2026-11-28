@@ -1,0 +1,10 @@
+run,method,batch,wall_seconds,config
+t2_memit_bs1_n500,MEMIT,1,3975,configs/comp/t2_memit_bs1_n500.yaml
+t2_memit_bs10_n500,MEMIT,10,1899,configs/comp/t2_memit_bs10_n500.yaml
+t2_memit_bs100_n500,MEMIT,100,1715,configs/comp/t2_memit_bs100_n500.yaml
+t2_alpha_bs1_n500,AlphaEdit,1,4889,configs/comp/t2_alpha_bs1_n500.yaml
+t2_alpha_bs10_n500,AlphaEdit,10,2243,configs/comp/t2_alpha_bs10_n500.yaml
+t2_alpha_bs100_n500,AlphaEdit,100,1748,configs/comp/t2_alpha_bs100_n500.yaml
+comp_beta_bs1_n500,BetaEdit,1,4077,configs/comp/comp_beta_bs1_n500.yaml
+comp_beta_bs10_n500,BetaEdit,10,4078,configs/comp/comp_beta_bs10_n500.yaml
+comp_beta_bs100_n500,BetaEdit,100,3829,configs/comp/comp_beta_bs100_n500.yaml

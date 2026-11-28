@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# TeX build products
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+report/build/
+
+# OS noise
+.DS_Store
+Thumbs.db

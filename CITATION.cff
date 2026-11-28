@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying analysis, cite the repository."
+title: "Orthogonal Knowledge Editing: Component Ablation"
+type: software
+authors:
+  - name: "orth-capacity"
+license: MIT
+date-released: 2026-11-28

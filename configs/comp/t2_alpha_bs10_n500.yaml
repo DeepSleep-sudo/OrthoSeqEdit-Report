@@ -1,0 +1,27 @@
+run_name: t2_alpha_bs10_n500
+model: ${ORTH_MODEL}
+dtype: bfloat16
+attn_implementation: sdpa
+local_files_only: true
+dataset: counterfact
+n_edits: 500
+batch_size: 10
+shuffle: false
+immediate_eval: false
+seed: 42
+panel: 100
+retention_cases: data/retention_cf_2000.json
+checkpoints:
+- 1
+- 10
+- 20
+- 50
+- 100
+- 150
+- 200
+- 300
+- 400
+- 500
+probes: {}
+algorithm: easy_alphaedit
+algo_kwargs: {}
